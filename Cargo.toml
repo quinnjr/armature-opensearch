@@ -1,6 +1,6 @@
 [package]
 name = "armature-opensearch"
-version = "0.7.0"
+version = "0.8.0"
 edition = "2024"
 rust-version = "1.100"
 authors = ["Joseph Quinn <quinn.josephr@proton.me>"]
@@ -19,7 +19,7 @@ rustls = ["opensearch/rustls-tls"]
 aws-auth = ["dep:aws-smithy-types", "dep:aws-credential-types", "dep:aws-types", "opensearch/aws-auth"]
 
 [dependencies]
-armature-log = { version = "0.3" }
+armature-log = { version = "0.4" }
 
 # OpenSearch client
 opensearch = { version = "2", default-features = false }
