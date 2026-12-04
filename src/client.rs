@@ -667,9 +667,12 @@ impl std::fmt::Debug for OpenSearchClient {
     }
 }
 
-#[cfg(test)]
+// Every test needs `rustls` or `aws-auth`; without either the module would be
+// nothing but unused imports.
+#[cfg(all(test, any(feature = "rustls", feature = "aws-auth")))]
 mod tests {
     use super::*;
+    #[cfg(feature = "rustls")]
     use crate::config::TlsConfig;
 
     #[cfg(feature = "rustls")]
