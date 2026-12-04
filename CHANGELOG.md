@@ -9,6 +9,10 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+### Changed
+
+- AWS dependencies moved to the aws-config 1.13 generation (aws-types 1.7, aws-credential-types 1.3.1); the `aws-smithy-types` `<1.7` cap is gone, so the AWS stack resolves aws-smithy-types 1.9 / aws-smithy-runtime 1.16 / aws-sigv4 1.6. This removes `pin-utils` (RUSTSEC-2026-0441) and the AWS path to `crypto-bigint` 0.5 (RUSTSEC-2026-0387) from the dependency graph. The `aws-auth` feature no longer pulls a direct `aws-smithy-types` dependency.
+
 ## [0.8.0] - 2026-12-04
 
 ### Changed
